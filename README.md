@@ -69,7 +69,8 @@ classDiagram
 
 ## Скриншот вывод 
 
-![Скриншот запуска работы №17](output.jpg)
+<img width="465" height="511" alt="17" src="https://github.com/user-attachments/assets/fa389505-17a3-4b90-be40-8d17601f83fe" />
+
 
 ## Вывод
 
